@@ -1,2 +1,3 @@
-facturas/dataset
-pedidos/dataset
+dataset/bronze
+dataset/silver
+dataset/gold 
